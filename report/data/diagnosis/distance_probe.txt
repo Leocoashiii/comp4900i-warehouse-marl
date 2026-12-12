@@ -1,0 +1,11 @@
+train: 30841 samples (request 15816, deliver 15025); scripted-A deliveries 12.31
+test: 518 samples (request 266, deliver 252); scripted-A deliveries 12.45
+train used: 30000 (request 15378, deliver 14622)
+30k (rule) 139                     request  test nearest-acc mean 0.972 (seeds 0.977, 0.970, 0.970); test exact 0.969; train nearest-acc 1.000
+30k (rule) 139                     deliver  test nearest-acc mean 1.000 (seeds 1.000, 1.000, 1.000); test exact 1.000; train nearest-acc 1.000
+30k (rule) 139 + 54 distance       request  test nearest-acc mean 0.989 (seeds 0.985, 0.992, 0.989); test exact 0.989; train nearest-acc 1.000
+30k (rule) 139 + 54 distance       deliver  test nearest-acc mean 1.000 (seeds 1.000, 1.000, 1.000); test exact 1.000; train nearest-acc 1.000
+5k (reference) 139                 request  test nearest-acc mean 0.902 (seeds 0.898, 0.917, 0.891); test exact 0.888; train nearest-acc 1.000
+5k (reference) 139                 deliver  test nearest-acc mean 0.993 (seeds 0.992, 0.992, 0.996); test exact 0.993; train nearest-acc 1.000
+5k (reference) 139 + 54 distance   request  test nearest-acc mean 0.954 (seeds 0.955, 0.955, 0.951); test exact 0.946; train nearest-acc 1.000
+5k (reference) 139 + 54 distance   deliver  test nearest-acc mean 1.000 (seeds 1.000, 1.000, 1.000); test exact 1.000; train nearest-acc 1.000

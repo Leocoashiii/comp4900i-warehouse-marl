@@ -1,0 +1,31 @@
+kind,name,run_seed,test_deliveries,diff,ci_lo,ci_hi
+group,IPPO-A,0,8.31,,,
+group,IPPO-A,1,8.19,,,
+group,IPPO-A,2,7.72,,,
+group,IPPO-A,3,8.31,,,
+group,IPPO-A,4,7.55,,,
+group,E1,0,8.73,,,
+group,E1,1,8.32,,,
+group,E1,2,8.38,,,
+group,E1,3,8.26,,,
+group,E1,4,8.13,,,
+group,IPPO-B,0,9.24,,,
+group,IPPO-B,1,8.87,,,
+group,IPPO-B,2,8.88,,,
+group,IPPO-B,3,9.44,,,
+group,IPPO-B,4,8.95,,,
+group,MAPPO-A,0,8.86,,,
+group,MAPPO-A,1,8.88,,,
+group,MAPPO-A,2,8.86,,,
+group,MAPPO-A,3,8.44,,,
+group,MAPPO-A,4,8.61,,,
+group,MAPPO-B,0,9.03,,,
+group,MAPPO-B,1,8.48,,,
+group,MAPPO-B,2,8.9,,,
+group,MAPPO-B,3,9.51,,,
+group,MAPPO-B,4,8.65,,,
+difference,IPPO: B − A,,,1.06,0.6006,1.5194
+difference,IPPO-B − E1,,,0.712,0.3622,1.0618
+difference,E1 − IPPO-A,,,0.348,-0.1009,0.7969
+difference,MAPPO: B − A,,,0.184,-0.3025,0.6705
+difference,MAPPO-A − IPPO-A,,,0.714,0.2726,1.1554

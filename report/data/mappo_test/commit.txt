@@ -1,0 +1,8 @@
+6e7d077c59680704558931db35f9a1473c52fc2a
+git status --porcelain:
+(clean)
+mappo runs: results/mappo
+ippo runs: results/main
+ippo test records: results/test
+test seeds: 20000-20099 (100)
+validation seeds: 10000-10019 (20)

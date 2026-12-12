@@ -1,0 +1,9 @@
+1a85bb9c270d2e17a95e40ba467479a04de25fcf
+git status --porcelain:
+(clean)
+e2 runs: results/e2
+ippo test records: results/test
+mappo test records: results/mappo_test
+test points: [2000000, 5000000, 10000000, 20000000]
+check point: 2000000
+test seeds: 20000-20099 (100)

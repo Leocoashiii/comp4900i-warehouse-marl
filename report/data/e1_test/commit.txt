@@ -1,0 +1,7 @@
+1a85bb9c270d2e17a95e40ba467479a04de25fcf
+git status --porcelain:
+(clean)
+e1 runs: results/e1
+ippo test records: results/test
+test seeds: 20000-20099 (100)
+validation seeds: 10000-10019 (20)
