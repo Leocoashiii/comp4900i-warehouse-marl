@@ -1,4 +1,4 @@
-# Communication-assisted MARL for warehouse loading and transport
+# Measuring How Fixed-Protocol Intent Sharing Affects Coordination and Learning Stability in a Simulated Warehouse
 
 Code for the COMP 4900I report: two carriers and one picker in the TA-RWARE `tiny` warehouse learn with IPPO
 (decision-level PPO) with or without a fixed-format broadcast message (committed target, carrying flag, phase). The
